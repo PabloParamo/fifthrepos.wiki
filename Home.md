@@ -1,4 +1,4 @@
 **Home page: Welcome to the fifthrepos wiki!**
 * The fifthrepose is a repository set up by lecturer to demonstrate the use of Git and GitHub to students. We use this to illustrate the git branch and get merge processes.
 * The fifthrepos was originated by John Smith. Subsequently, Jack Jones was invited as a collaborator so that multiple users are developing codes at the same time.
-* New features: Feat_cheque1.
+* New features: [feat_cheque1 feature](https://github.com/PabloParamo/fifthrepons/wiki/feat_cheque1).
